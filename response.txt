@@ -1,0 +1,5 @@
+I'd be happy to help you with your web development course.
+
+So, regarding your question about forms in HTML... In video 7, we covered the basics of forms and input tags from the very beginning (at timestamp 0.0) up until approximately 4.9 seconds. So if you want to learn more about how forms work in HTML or what input tags are, I'd recommend checking out video 7.
+
+Is there anything else I can help you with regarding web development?
